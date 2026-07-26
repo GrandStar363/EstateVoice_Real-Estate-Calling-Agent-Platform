@@ -1,16 +1,16 @@
 <div align="center">
 
 <p align="center">
-  <img src="YOUR_LOGO_URL" alt="Revee AI Logo" height="40">
+  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1785078117/estatevoice_njzwy4.png" alt="EstateVoice Logo" height="60">
 </p>
 
-# Revee AI — AI-Powered Real Estate Calling Agent SaaS
+# EstateVoice — AI-Powered Real Estate Calling Agent SaaS
 
 > A Production-Ready AI Voice Platform Built with **Next.js** that automates property inquiries, AI phone calls, appointment booking, lead qualification, CRM management, and property listings using intelligent multi-agent workflows.
 
 <br>
 
-![Revee AI](YOUR_THUMBNAIL_URL)
+![EstateVoice](https://res.cloudinary.com/fouziaoreen/image/upload/v1785078131/estatevoice-thumbnail_pax4rk.png)
 
 </div>
 
@@ -18,13 +18,13 @@
 
 # 🚀 Overview
 
-**Revee AI** is a modern AI-powered Real Estate SaaS that helps agencies automate customer interactions using intelligent AI voice agents. From answering incoming calls and qualifying leads to scheduling property visits and updating the CRM automatically, the platform streamlines every stage of the real estate sales process.
+**EstateVoice** is a modern AI-powered Real Estate SaaS that helps agencies automate customer interactions using intelligent AI voice agents. From answering incoming calls and qualifying leads to scheduling property visits and updating the CRM automatically, the platform streamlines every stage of the real estate sales process.
 
-Built with **Next.js**, **Supabase**, **OpenAI GPT-5.5**, **Twilio Voice**, **Deepgram**, **ElevenLabs**, **LangGraph**, and **Stripe**, Revee AI delivers a scalable, production-ready solution for modern real estate businesses.
+Built with **Next.js**, **Supabase**, **OpenAI GPT-5.5**, **Twilio Voice**, **Deepgram**, **ElevenLabs**, **LangGraph**, and **Stripe**, EstateVoice AI delivers a scalable, production-ready solution for modern real estate businesses.
 
 ---
 
-# ✨ Why Revee AI?
+# ✨ Why EstateVoice AI?
 
 -  AI Voice Receptionist
 -  Automatic Call Handling
@@ -294,11 +294,11 @@ public/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Fouzia-Oreen/ReveeAI.git
+git clone https://github.com/Fouzia-Oreen/EstateVoice.git
 ```
 
 ```bash
-cd Revee-AI
+cd EstateVoice
 ```
 
 ---
@@ -383,7 +383,7 @@ This project is licensed under the **MIT License**.
 
 # ⭐ Support
 
-If you found **Revee AI** helpful, consider giving this repository a **⭐**.
+If you found **EstateVoice AI** helpful, consider giving this repository a **⭐**.
 
 Your support helps motivate future open-source projects!
 
