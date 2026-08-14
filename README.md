@@ -294,11 +294,11 @@ public/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Fouzia-Oreen/EstateVoice.git
+git clone https://github.com/GrandStar363/EstateVoice_Real-Estate-Calling-Agent-Platform.git
 ```
 
 ```bash
-cd EstateVoice
+cd EstateVoice_Real-Estate-Calling-Agent-Platform
 ```
 
 ---
@@ -363,21 +363,6 @@ RESEND_API_KEY=
 Contributions are always welcome!
 
 Feel free to fork this repository, open an issue, or submit a pull request.
-
----
-
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-# 📬 Contact
-
-**Fouzia Oreen**
-
-- 🌐 Portfolio: https://fouziaoreen.com
-- 💼 GitHub: https://github.com/Fouzia-Oreen
 
 ---
 
